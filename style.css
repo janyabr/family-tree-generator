@@ -1,0 +1,142 @@
+body {
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle, #1e2a47, #0f4b6e); /* More prominent dark blue radial gradient */
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+    /*overflow-x: scroll; /* Allows for scrolling when content exceeds the viewport */
+    /*min-height: 100vh; /* Ensures the body takes at least the full height of the screen */
+}
+
+h3 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.form-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+    margin-bottom: 20px;
+}
+
+label {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+input {
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    border: 2px solid #4b6a82;
+    background-color: #e1f0f8;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0f4b6e;
+    background-color: #d0e9f5;
+}
+
+input:hover {
+    border-color: #5c8b9c;
+    background-color: #c0e1f1;
+}
+
+button {
+    padding: 14px 30px;
+    background: linear-gradient(to right, #6a1b9a, #4a148c); /* Dark purple gradient button */
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: linear-gradient(to right, #4a148c, #6a1b9a); /* Reverse gradient on hover */
+}
+
+button:focus {
+    outline: none;
+}
+
+#family-tree {
+    margin-top: 40px;
+    width: 100%;
+    overflow-y: auto; /* Allows the tree to scroll if content grows beyond the screen */
+    flex-grow: 1; /* Ensures the family tree area grows to fill available space */
+}
+
+/* Media query for mobile screens */
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .form-group {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+
+    .form-group input {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+}
+
+/* Media query for tablet screens */
+@media screen and (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .form-group {
+        width: 60%;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+    }
+}

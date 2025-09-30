@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Tree</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+
+    <!-- Grandfather's Information Form -->
+    <div id="root-person-form">
+        <h3>Enter Grandfather's Information</h3>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="grandfather-name">Name:</label>
+                <input type="text" id="grandfather-name" placeholder="Grandfather's name" required />
+            </div>
+            <div class="form-group">
+                <label for="grandfather-dob">Date of Birth:</label>
+                <input type="date" id="grandfather-dob" required />
+            </div>
+        </div>
+        <button id="set-grandfather">Set Grandfather</button>
+    </div>
+
+    <!-- Add Person Form -->
+    <div>
+        <h3>Add a Person</h3>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Person's name" />
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" />
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-group">
+                <label for="parent-name">Parent's Name:</label>
+                <input type="text" id="parent-name" placeholder="Parent's name" />
+            </div>
+            <div class="form-group">
+                <label for="designation">Designation:</label>
+                <input type="text" id="designation" placeholder="Role in the family" />
+            </div>
+            <div class="form-group">
+                <label for="spouse-name">Spouse's Name (optional):</label>
+                <input type="text" id="spouse-name" placeholder="Spouse's name" />
+            </div>
+        </div>
+
+        <button id="add-person">Add Person</button>
+    </div>
+
+    <!-- Family Tree Display -->
+    <div id="family-tree"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
